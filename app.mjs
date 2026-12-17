@@ -51,6 +51,23 @@ function resultCell(result) {
 
 function render() {
   const {rows, headers, compare} = state;
+  const finding = byId('finding');
+  finding.replaceChildren();
+  finding.hidden = !compare;
+  if (compare) {
+    const extra = rows.filter(({cells: [left, right]}) =>
+      evidenceKind(left.status) !== 'evidence' && evidenceKind(right.status) === 'evidence');
+    const lead = document.createElement('strong');
+    lead.textContent = extra.length
+      ? 'MiniLM suggested evidence for ' + extra.length + ' additional requirement' + (extra.length === 1 ? '.' : 's.')
+      : 'MiniLM found no additional requirements with possible evidence.';
+    finding.append(lead);
+    if (extra.length) {
+      const detail = document.createElement('p');
+      detail.textContent = 'For “' + extra[0].requirement + '”, review this CV line: “' + extra[0].cells[1].evidence + '”';
+      finding.append(detail);
+    }
+  }
   columns.replaceChildren(...['Requirement', ...headers].map(label => {
     const th = document.createElement('th');
     th.scope = 'col';
@@ -102,7 +119,7 @@ example.addEventListener('click', () => {
   cv.value = 'Built a Python tool for weekly inventory reports.\nCreated a dashboard with Tableau.\nCurrently learning SQL.';
   requirements.value = 'Python\nTableau\nSQL\nData visualization\nThree years of Python experience';
   exampleNote.hidden = false;
-  reset('Example ready. Choose a comparison method.');
+  reset('');
 });
 byId('clear').addEventListener('click', () => {
   form.reset();
@@ -125,8 +142,8 @@ form.addEventListener('submit', async event => {
     reset('Use 1–120 CV lines and 1–40 requirement lines.');
     return;
   }
-  const mode = event.submitter?.value ?? 'keyword';
-  const buttons = [...form.querySelectorAll('button'), example];
+  const mode = byId('method').value;
+  const buttons = [...form.querySelectorAll('button, select'), example];
   const lock = value => {
     busy = value;
     buttons.forEach(button => { button.disabled = value; });
@@ -142,11 +159,11 @@ form.addEventListener('submit', async event => {
     } else {
       const rows = await semantic(input);
       if (mode === 'both') {
-        state = {rows: alignComparisons(keyword, rows), headers: ['Keyword result', 'Semantic result'], compare: true};
+        state = {rows: alignComparisons(keyword, rows), headers: ['Keyword search', 'MiniLM semantic search'], compare: true};
         render();
-        message('Side-by-side comparison: ' + rows.length + ' requirements checked.');
+        message('');
       } else {
-        showSingle(rows, 'Semantic result');
+        showSingle(rows, 'MiniLM semantic search');
         message('Semantic comparison: ' + rows.length + ' requirements checked.');
       }
     }

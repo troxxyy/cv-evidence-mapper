@@ -9,20 +9,17 @@
   <script type="module" src="/app.mjs"></script>
 </head>
 <body>
-  <header class="hero">
-    <div class="shell">
-      <div class="masthead"><span>COMP385 / Applied AI capstone</span><span class="local">Local prototype</span></div>
-      <h1>CV Evidence Mapper</h1>
-      <p>Find the original CV line behind a job requirement. Compare what exact search finds with what a local language model suggests.</p>
-    </div>
-  </header>
   <main class="shell">
     <section class="workspace" aria-labelledby="input-title">
+      <div class="course"><span>COMP385 · AI Capstone Project</span><span>Sina Cetinkaya · Fall 2026</span></div>
       <div class="section-head">
-        <div><p class="step">01 / Inputs</p><h2 id="input-title">Set up a comparison</h2></div>
-        <button class="button secondary" id="example" type="button">Load fictional example</button>
+        <div>
+          <h1 id="input-title">CV Evidence Mapper</h1>
+          <p class="question">Can MiniLM find relevant CV lines that keyword search misses?</p>
+        </div>
+        <button class="button text" id="example" type="button">Load fictional example</button>
       </div>
-      <p id="example-note" class="sample-note" hidden>Fictional example loaded. Compare both methods to see how they handle the Tableau and SQL lines.</p>
+      <p id="example-note" class="sr-only" hidden>Fictional example loaded. Compare both methods to see how they handle the Tableau and SQL lines.</p>
       <form id="compare">
         <div class="fields">
           <div>
@@ -37,18 +34,29 @@
           </div>
         </div>
         <div class="actions">
-          <button class="button primary" type="submit" value="keyword">Compare keywords</button>
-          <button class="button secondary" type="submit" value="semantic">Try semantic comparison</button>
-          <button class="button secondary" type="submit" value="both">Compare side by side</button>
-          <button class="button text" id="clear" type="button">Clear inputs</button>
+          <select id="method" aria-label="Comparison method">
+            <option value="both">Compare side by side</option>
+            <option value="keyword">Keywords only</option>
+            <option value="semantic">MiniLM only</option>
+          </select>
+          <button class="button text" id="clear" type="button">Clear</button>
+          <button class="button primary" type="submit">Compare</button>
         </div>
       </form>
-      <p class="privacy"><strong>Local by design.</strong> Keyword search runs in this tab. Semantic search sends text to the local server only. The app does not save the inputs or rank applicants.</p>
+      <div class="method-info">
+        <details>
+          <summary>How the AI comparison works</summary>
+          <p>Keyword search looks for the wording in the job posting. The local all-MiniLM-L6-v2 model converts each requirement and eligible CV line into a 384-dimensional vector.</p>
+          <p>The app compares vectors using cosine similarity. It shows the closest line if its score reaches roughly 0.287, a threshold chosen on fictional examples. A similarity score measures how closely the texts relate, not whether someone has a skill.</p>
+        </details>
+        <p class="privacy">Runs locally. Your text isn’t saved.</p>
+      </div>
     </section>
-    <section class="review" aria-labelledby="result-title">
-      <div class="section-head"><div><p class="step">02 / Results</p><h2 id="result-title">Review the evidence</h2></div></div>
-      <p id="summary" role="status">No comparison yet. Load the example or enter your own text to begin.</p>
+    <section class="review" aria-label="Results">
+      <p id="summary" role="status"></p>
       <div id="results" hidden>
+        <h2>Comparison results</h2>
+        <div id="finding" hidden></div>
         <div class="filter-line" id="filter-line" hidden>
           <label class="filter"><input type="checkbox" id="differences"> Show only differences</label>
           <p id="filter-summary" class="hint" role="status"></p>
@@ -62,7 +70,7 @@
         <p class="hint">An excerpt is a suggestion to review, not proof of experience. A missing excerpt does not rule out experience.</p>
       </div>
     </section>
-    <footer>CV Evidence Mapper / Fall 2026</footer>
+
   </main>
 </body>
 </html>

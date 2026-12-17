@@ -4,7 +4,7 @@ This local prototype helps a student compare CV lines against requirements they 
 
 ## Try it locally
 
-For the keyword baseline, run `python3.12 server.py --keyword-only --port 3850` in this folder and open `http://127.0.0.1:3850/`. Select **Load fictional example** and **Compare keywords**. No third-party Python packages are required. Use Python 3.12 for the tests too; the system `python3` on some Macs is older. Only demo assets are served; the CV and requirements stay in the browser.
+For the keyword baseline, run `python3.12 server.py --keyword-only --port 3850` in this folder and open `http://127.0.0.1:3850/`. Select **Load fictional example**, choose **Keywords only**, then click **Compare**. No third-party Python packages are required. Use Python 3.12 for the tests too; the system `python3` on some Macs is older. Only demo assets are served; the CV and requirements stay in the browser.
 
 For the optional semantic mode, use Python 3.12 and the packages in `requirements.txt`. Use a verified local copy of [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) at revision `c9745ed1d9f207416be6d2e6f8de32d1f16199bf`. Set up the checkpoint from the official model card if it is not already cached. The runtime requires safetensors and does not download anything or execute custom model code.
 
@@ -18,7 +18,7 @@ python3.12 -m venv .venv
 .venv/bin/python server.py --model-dir ./minilm-local
 ```
 
-Open `http://127.0.0.1:3851/`, load the fictional example and select **Compare side by side**. **Show only differences** keeps rows with a changed excerpt or review category. The two methods also run independently. If the model is unavailable, the side-by-side action keeps the keyword results and explains the fallback. Use fictional inputs for the demo. CV text goes only to this loopback server during a semantic comparison, and the server does not store it or log it.
+Open `http://127.0.0.1:3851/`, load the fictional example, choose **Compare side by side**, then click **Compare**. **Show only differences** keeps rows with a changed excerpt or review category. The two methods also run independently. If the model is unavailable, the side-by-side action keeps the keyword results and explains the fallback. Use fictional inputs for the demo. CV text goes only to this loopback server during a semantic comparison, and the server does not store it or log it.
 
 The download command runs once, before opening the demo. It fetches only public model files from the pinned official repository. If the exact checkpoint is already cached locally, skip the download and run `.venv/bin/python server.py`. On Windows, use `py -3.12` and `.venv\Scripts\` instead of `python3.12` and `.venv/bin/`; the package was verified on macOS arm64.
 
