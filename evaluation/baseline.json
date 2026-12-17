@@ -1,0 +1,196 @@
+{
+  "counts": {
+    "calibration": {
+      "pairs": 4,
+      "requirements": 20,
+      "supported": 12,
+      "unsupported": 8,
+      "correctEvidence": 4,
+      "wrongEvidence": 0,
+      "missedSupported": 8,
+      "unsupportedMatches": 0,
+      "unsupportedAbstentions": 8
+    },
+    "evaluation": {
+      "pairs": 8,
+      "requirements": 40,
+      "supported": 24,
+      "unsupported": 16,
+      "correctEvidence": 11,
+      "wrongEvidence": 0,
+      "missedSupported": 13,
+      "unsupportedMatches": 3,
+      "unsupportedAbstentions": 13
+    }
+  },
+  "errors": [
+    {
+      "split": "calibration",
+      "id": "c01",
+      "requirement": "Data visualization",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "calibration",
+      "id": "c01",
+      "requirement": "Documentation",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "calibration",
+      "id": "c02",
+      "requirement": "SQL",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "calibration",
+      "id": "c03",
+      "requirement": "Data cleaning",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "calibration",
+      "id": "c03",
+      "requirement": "Public speaking",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "calibration",
+      "id": "c04",
+      "requirement": "Hypothesis testing",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "calibration",
+      "id": "c04",
+      "requirement": "Data visualization",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "calibration",
+      "id": "c04",
+      "requirement": "Project documentation",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "evaluation",
+      "id": "e01",
+      "requirement": "Data visualization",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "evaluation",
+      "id": "e01",
+      "requirement": "Data cleaning",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "evaluation",
+      "id": "e02",
+      "requirement": "Bug reporting",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "evaluation",
+      "id": "e03",
+      "requirement": "A/B testing",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "evaluation",
+      "id": "e03",
+      "requirement": "Communication",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "evaluation",
+      "id": "e03",
+      "requirement": "Docker",
+      "issue": "unsupported match",
+      "status": "Exact mention — verify context"
+    },
+    {
+      "split": "evaluation",
+      "id": "e04",
+      "requirement": "Model evaluation",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "evaluation",
+      "id": "e05",
+      "requirement": "Data documentation",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "evaluation",
+      "id": "e05",
+      "requirement": "Python",
+      "issue": "unsupported match",
+      "status": "Exact mention — verify context"
+    },
+    {
+      "split": "evaluation",
+      "id": "e05",
+      "requirement": "SQL",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "evaluation",
+      "id": "e06",
+      "requirement": "Data quality checks",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "evaluation",
+      "id": "e06",
+      "requirement": "Written communication",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "evaluation",
+      "id": "e07",
+      "requirement": "API integration",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "evaluation",
+      "id": "e08",
+      "requirement": "PostgreSQL",
+      "issue": "unsupported match",
+      "status": "Exact mention — verify context"
+    },
+    {
+      "split": "evaluation",
+      "id": "e08",
+      "requirement": "Reproducible reporting",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    },
+    {
+      "split": "evaluation",
+      "id": "e08",
+      "requirement": "Data visualization",
+      "issue": "missed evidence",
+      "status": "No exact mention"
+    }
+  ]
+}

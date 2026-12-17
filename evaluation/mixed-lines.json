@@ -1,0 +1,328 @@
+{
+  "modelRevision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+  "cutoff": 0.2869322896003723,
+  "summary": {
+    "mixed": {
+      "supported": {
+        "keyword baseline": {
+          "unclear excerpt": 4,
+          "withheld": 2,
+          "correct source": 2
+        },
+        "keyword demo": {
+          "unclear excerpt": 6,
+          "withheld": 2
+        },
+        "screened MiniLM": {
+          "withheld": 8
+        }
+      },
+      "unsupported": {
+        "keyword baseline": {
+          "unclear excerpt": 5,
+          "withheld": 1,
+          "unsupported match": 2
+        },
+        "keyword demo": {
+          "unclear excerpt": 7,
+          "withheld": 1
+        },
+        "screened MiniLM": {
+          "withheld": 8
+        }
+      }
+    },
+    "control": {
+      "supported": {
+        "keyword baseline": {
+          "correct source": 2,
+          "withheld": 2
+        },
+        "keyword demo": {
+          "correct source": 2,
+          "withheld": 2
+        },
+        "screened MiniLM": {
+          "correct source": 4
+        }
+      },
+      "unsupported": {
+        "keyword baseline": {
+          "withheld": 4
+        },
+        "keyword demo": {
+          "withheld": 4
+        },
+        "screened MiniLM": {
+          "withheld": 4
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "sample": "m01",
+      "category": "mixed",
+      "requirement": "SQL",
+      "expectedSource": 1,
+      "outcomes": {
+        "keyword baseline": "unclear excerpt",
+        "keyword demo": "unclear excerpt",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "m01",
+      "category": "mixed",
+      "requirement": "Docker",
+      "expectedSource": null,
+      "outcomes": {
+        "keyword baseline": "unclear excerpt",
+        "keyword demo": "unclear excerpt",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "m02",
+      "category": "mixed",
+      "requirement": "Data visualization",
+      "expectedSource": 1,
+      "outcomes": {
+        "keyword baseline": "withheld",
+        "keyword demo": "withheld",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "m02",
+      "category": "mixed",
+      "requirement": "Power BI",
+      "expectedSource": null,
+      "outcomes": {
+        "keyword baseline": "unclear excerpt",
+        "keyword demo": "unclear excerpt",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "m03",
+      "category": "mixed",
+      "requirement": "Git",
+      "expectedSource": 1,
+      "outcomes": {
+        "keyword baseline": "unclear excerpt",
+        "keyword demo": "unclear excerpt",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "m03",
+      "category": "mixed",
+      "requirement": "Kubernetes",
+      "expectedSource": null,
+      "outcomes": {
+        "keyword baseline": "unclear excerpt",
+        "keyword demo": "unclear excerpt",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "m04",
+      "category": "mixed",
+      "requirement": "AWS Lambda",
+      "expectedSource": 1,
+      "outcomes": {
+        "keyword baseline": "unclear excerpt",
+        "keyword demo": "unclear excerpt",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "m04",
+      "category": "mixed",
+      "requirement": "Terraform",
+      "expectedSource": null,
+      "outcomes": {
+        "keyword baseline": "withheld",
+        "keyword demo": "withheld",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "m05",
+      "category": "mixed",
+      "requirement": "Vue",
+      "expectedSource": 1,
+      "outcomes": {
+        "keyword baseline": "unclear excerpt",
+        "keyword demo": "unclear excerpt",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "m05",
+      "category": "mixed",
+      "requirement": "React",
+      "expectedSource": null,
+      "outcomes": {
+        "keyword baseline": "unclear excerpt",
+        "keyword demo": "unclear excerpt",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "m06",
+      "category": "mixed",
+      "requirement": "Relational schema design",
+      "expectedSource": 1,
+      "outcomes": {
+        "keyword baseline": "withheld",
+        "keyword demo": "withheld",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "m06",
+      "category": "mixed",
+      "requirement": "Redis",
+      "expectedSource": null,
+      "outcomes": {
+        "keyword baseline": "unclear excerpt",
+        "keyword demo": "unclear excerpt",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "m07",
+      "category": "mixed",
+      "requirement": "pytest",
+      "expectedSource": 1,
+      "outcomes": {
+        "keyword baseline": "correct source",
+        "keyword demo": "unclear excerpt",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "m07",
+      "category": "mixed",
+      "requirement": "Cypress",
+      "expectedSource": null,
+      "outcomes": {
+        "keyword baseline": "unsupported match",
+        "keyword demo": "unclear excerpt",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "m08",
+      "category": "mixed",
+      "requirement": "Flask",
+      "expectedSource": 1,
+      "outcomes": {
+        "keyword baseline": "correct source",
+        "keyword demo": "unclear excerpt",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "m08",
+      "category": "mixed",
+      "requirement": "Azure",
+      "expectedSource": null,
+      "outcomes": {
+        "keyword baseline": "unsupported match",
+        "keyword demo": "unclear excerpt",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "c01",
+      "category": "control",
+      "requirement": "React",
+      "expectedSource": 1,
+      "outcomes": {
+        "keyword baseline": "correct source",
+        "keyword demo": "correct source",
+        "screened MiniLM": "correct source"
+      }
+    },
+    {
+      "sample": "c01",
+      "category": "control",
+      "requirement": "Svelte",
+      "expectedSource": null,
+      "outcomes": {
+        "keyword baseline": "withheld",
+        "keyword demo": "withheld",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "c02",
+      "category": "control",
+      "requirement": "Automated regression testing",
+      "expectedSource": 1,
+      "outcomes": {
+        "keyword baseline": "withheld",
+        "keyword demo": "withheld",
+        "screened MiniLM": "correct source"
+      }
+    },
+    {
+      "sample": "c02",
+      "category": "control",
+      "requirement": "Selenium",
+      "expectedSource": null,
+      "outcomes": {
+        "keyword baseline": "withheld",
+        "keyword demo": "withheld",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "c03",
+      "category": "control",
+      "requirement": "Data visualization",
+      "expectedSource": 1,
+      "outcomes": {
+        "keyword baseline": "withheld",
+        "keyword demo": "withheld",
+        "screened MiniLM": "correct source"
+      }
+    },
+    {
+      "sample": "c03",
+      "category": "control",
+      "requirement": "Kafka",
+      "expectedSource": null,
+      "outcomes": {
+        "keyword baseline": "withheld",
+        "keyword demo": "withheld",
+        "screened MiniLM": "withheld"
+      }
+    },
+    {
+      "sample": "c04",
+      "category": "control",
+      "requirement": "Docker",
+      "expectedSource": 1,
+      "outcomes": {
+        "keyword baseline": "correct source",
+        "keyword demo": "correct source",
+        "screened MiniLM": "correct source"
+      }
+    },
+    {
+      "sample": "c04",
+      "category": "control",
+      "requirement": "Kubernetes",
+      "expectedSource": null,
+      "outcomes": {
+        "keyword baseline": "withheld",
+        "keyword demo": "withheld",
+        "screened MiniLM": "withheld"
+      }
+    }
+  ]
+}

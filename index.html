@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>CV Evidence Mapper</title>
+  <link rel="stylesheet" href="/app.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="shell">
+      <div class="masthead"><span>COMP385 / Applied AI capstone</span><span class="local">Local prototype</span></div>
+      <h1>CV Evidence Mapper</h1>
+      <p>Find the original CV line behind a job requirement. Compare what exact search finds with what a local language model suggests.</p>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="workspace" aria-labelledby="input-title">
+      <div class="section-head">
+        <div><p class="step">01 / Inputs</p><h2 id="input-title">Set up a comparison</h2></div>
+        <button class="button secondary" id="example" type="button">Load fictional example</button>
+      </div>
+      <p id="example-note" class="sample-note" hidden>Fictional example loaded. Compare both methods to see how they handle the Tableau and SQL lines.</p>
+      <form id="compare">
+        <div class="fields">
+          <div>
+            <label for="cv">CV text</label>
+            <p class="hint" id="cv-hint">One experience or skill statement per line.</p>
+            <textarea id="cv" maxlength="20000" required autocomplete="off" spellcheck="false" aria-describedby="cv-hint" placeholder="Built a dashboard with Tableau."></textarea>
+          </div>
+          <div>
+            <label for="requirements">Job requirements</label>
+            <p class="hint" id="requirements-hint">One requirement per line, phrased as in the posting.</p>
+            <textarea id="requirements" maxlength="4000" required autocomplete="off" spellcheck="false" aria-describedby="requirements-hint" placeholder="Python&#10;Data visualization"></textarea>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="button primary" type="submit" value="keyword">Compare keywords</button>
+          <button class="button secondary" type="submit" value="semantic">Try semantic comparison</button>
+          <button class="button secondary" type="submit" value="both">Compare side by side</button>
+          <button class="button text" id="clear" type="button">Clear inputs</button>
+        </div>
+      </form>
+      <p class="privacy"><strong>Local by design.</strong> Keyword search runs in this tab. Semantic search sends text to the local server only. The app does not save the inputs or rank applicants.</p>
+    </section>
+    <section class="review" aria-labelledby="result-title">
+      <div class="section-head"><div><p class="step">02 / Results</p><h2 id="result-title">Review the evidence</h2></div></div>
+      <p id="summary" role="status">No comparison yet. Load the example or enter your own text to begin.</p>
+      <div id="results" hidden>
+        <div class="filter-line" id="filter-line" hidden>
+          <label class="filter"><input type="checkbox" id="differences"> Show only differences</label>
+          <p id="filter-summary" class="hint" role="status"></p>
+        </div>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Evidence results table">
+          <table>
+            <caption class="sr-only">Original CV excerpts and review status by requirement</caption>
+            <thead><tr id="columns"></tr></thead><tbody id="rows"></tbody>
+          </table>
+        </div>
+        <p class="hint">An excerpt is a suggestion to review, not proof of experience. A missing excerpt does not rule out experience.</p>
+      </div>
+    </section>
+    <footer>CV Evidence Mapper / Fall 2026</footer>
+  </main>
+</body>
+</html>

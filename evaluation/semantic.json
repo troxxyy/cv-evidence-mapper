@@ -1,0 +1,391 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "expectedRevision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+  "semanticRaw": {
+    "calibration": {
+      "cutoff": 1.000001,
+      "unsupportedMatchBudget": 0,
+      "counts": {
+        "requirements": 20,
+        "supported": 12,
+        "unsupported": 8,
+        "correctEvidence": 0,
+        "wrongEvidence": 0,
+        "missedSupported": 12,
+        "unsupportedMatches": 0,
+        "unsupportedAbstentions": 8
+      }
+    },
+    "evaluation": {
+      "counts": {
+        "requirements": 40,
+        "supported": 24,
+        "unsupported": 16,
+        "correctEvidence": 0,
+        "wrongEvidence": 0,
+        "missedSupported": 24,
+        "unsupportedMatches": 0,
+        "unsupportedAbstentions": 16
+      },
+      "errors": [
+        {
+          "sample": "e01",
+          "requirement": "Python",
+          "expectedLine": 1,
+          "returnedLine": null,
+          "topSimilarity": 0.328463,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e01",
+          "requirement": "Data visualization",
+          "expectedLine": 2,
+          "returnedLine": null,
+          "topSimilarity": 0.334018,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e01",
+          "requirement": "Data cleaning",
+          "expectedLine": 4,
+          "returnedLine": null,
+          "topSimilarity": 0.26222,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e02",
+          "requirement": "SQL",
+          "expectedLine": 1,
+          "returnedLine": null,
+          "topSimilarity": 0.523402,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e02",
+          "requirement": "Bug reporting",
+          "expectedLine": 4,
+          "returnedLine": null,
+          "topSimilarity": 0.508756,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e02",
+          "requirement": "JavaScript",
+          "expectedLine": 2,
+          "returnedLine": null,
+          "topSimilarity": 0.562414,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e03",
+          "requirement": "A/B testing",
+          "expectedLine": 1,
+          "returnedLine": null,
+          "topSimilarity": 0.25027,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e03",
+          "requirement": "Communication",
+          "expectedLine": 2,
+          "returnedLine": null,
+          "topSimilarity": 0.128364,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e03",
+          "requirement": "Excel",
+          "expectedLine": 4,
+          "returnedLine": null,
+          "topSimilarity": 0.486447,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e04",
+          "requirement": "Model evaluation",
+          "expectedLine": 2,
+          "returnedLine": null,
+          "topSimilarity": 0.222469,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e04",
+          "requirement": "Git",
+          "expectedLine": 3,
+          "returnedLine": null,
+          "topSimilarity": 0.656016,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e04",
+          "requirement": "PowerPoint",
+          "expectedLine": 1,
+          "returnedLine": null,
+          "topSimilarity": 0.483185,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e05",
+          "requirement": "Data documentation",
+          "expectedLine": 1,
+          "returnedLine": null,
+          "topSimilarity": 0.510741,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e05",
+          "requirement": "Tableau",
+          "expectedLine": 3,
+          "returnedLine": null,
+          "topSimilarity": 0.496549,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e05",
+          "requirement": "SQL",
+          "expectedLine": 4,
+          "returnedLine": null,
+          "topSimilarity": 0.36309,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e06",
+          "requirement": "Data quality checks",
+          "expectedLine": 1,
+          "returnedLine": null,
+          "topSimilarity": 0.231471,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e06",
+          "requirement": "Written communication",
+          "expectedLine": 3,
+          "returnedLine": null,
+          "topSimilarity": 0.320072,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e06",
+          "requirement": "C#",
+          "expectedLine": 4,
+          "returnedLine": null,
+          "topSimilarity": 0.64368,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e07",
+          "requirement": "Excel",
+          "expectedLine": 1,
+          "returnedLine": null,
+          "topSimilarity": 0.486226,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e07",
+          "requirement": "API integration",
+          "expectedLine": 2,
+          "returnedLine": null,
+          "topSimilarity": 0.493768,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e07",
+          "requirement": "Power BI",
+          "expectedLine": 4,
+          "returnedLine": null,
+          "topSimilarity": 0.613636,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e08",
+          "requirement": "Confidence intervals",
+          "expectedLine": 1,
+          "returnedLine": null,
+          "topSimilarity": 0.613876,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e08",
+          "requirement": "Reproducible reporting",
+          "expectedLine": 4,
+          "returnedLine": null,
+          "topSimilarity": 0.734409,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e08",
+          "requirement": "Data visualization",
+          "expectedLine": 2,
+          "returnedLine": null,
+          "topSimilarity": 0.344155,
+          "issue": "missed evidence"
+        }
+      ]
+    }
+  },
+  "semanticScreened": {
+    "calibration": {
+      "cutoff": 0.2869322896003723,
+      "unsupportedMatchBudget": 0,
+      "counts": {
+        "requirements": 20,
+        "supported": 12,
+        "unsupported": 8,
+        "correctEvidence": 12,
+        "wrongEvidence": 0,
+        "missedSupported": 0,
+        "unsupportedMatches": 0,
+        "unsupportedAbstentions": 8
+      }
+    },
+    "evaluation": {
+      "counts": {
+        "requirements": 40,
+        "supported": 24,
+        "unsupported": 16,
+        "correctEvidence": 18,
+        "wrongEvidence": 0,
+        "missedSupported": 6,
+        "unsupportedMatches": 5,
+        "unsupportedAbstentions": 11
+      },
+      "errors": [
+        {
+          "sample": "e01",
+          "requirement": "Data cleaning",
+          "expectedLine": 4,
+          "returnedLine": null,
+          "topSimilarity": 0.26222,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e03",
+          "requirement": "A/B testing",
+          "expectedLine": 1,
+          "returnedLine": null,
+          "topSimilarity": 0.25027,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e03",
+          "requirement": "Communication",
+          "expectedLine": 2,
+          "returnedLine": null,
+          "topSimilarity": 0.128364,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e04",
+          "requirement": "Cloud deployment",
+          "expectedLine": null,
+          "returnedLine": 1,
+          "topSimilarity": 0.40549,
+          "issue": "unsupported match"
+        },
+        {
+          "sample": "e04",
+          "requirement": "Model evaluation",
+          "expectedLine": 2,
+          "returnedLine": null,
+          "topSimilarity": 0.222469,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e04",
+          "requirement": "Three years of Python experience",
+          "expectedLine": null,
+          "returnedLine": 4,
+          "topSimilarity": 0.662919,
+          "issue": "unsupported match"
+        },
+        {
+          "sample": "e05",
+          "requirement": "Data engineering",
+          "expectedLine": null,
+          "returnedLine": 1,
+          "topSimilarity": 0.407054,
+          "issue": "unsupported match"
+        },
+        {
+          "sample": "e06",
+          "requirement": "Data quality checks",
+          "expectedLine": 1,
+          "returnedLine": null,
+          "topSimilarity": 0.231471,
+          "issue": "missed evidence"
+        },
+        {
+          "sample": "e06",
+          "requirement": "C++",
+          "expectedLine": null,
+          "returnedLine": 4,
+          "topSimilarity": 0.38826,
+          "issue": "unsupported match"
+        },
+        {
+          "sample": "e07",
+          "requirement": "SQL",
+          "expectedLine": null,
+          "returnedLine": 1,
+          "topSimilarity": 0.315731,
+          "issue": "unsupported match"
+        },
+        {
+          "sample": "e08",
+          "requirement": "Data visualization",
+          "expectedLine": 2,
+          "returnedLine": null,
+          "topSimilarity": 0.276368,
+          "issue": "missed evidence"
+        }
+      ]
+    }
+  },
+  "retrospectiveDemoDurationAudit": {
+    "durationRows": 1,
+    "originalScreened": {
+      "requirements": 40,
+      "supported": 24,
+      "unsupported": 16,
+      "correctEvidence": 18,
+      "wrongEvidence": 0,
+      "missedSupported": 6,
+      "unsupportedMatches": 5,
+      "unsupportedAbstentions": 11
+    },
+    "guardedScreened": {
+      "requirements": 40,
+      "supported": 24,
+      "unsupported": 16,
+      "correctEvidence": 18,
+      "wrongEvidence": 0,
+      "missedSupported": 6,
+      "unsupportedMatches": 4,
+      "unsupportedAbstentions": 12
+    }
+  },
+  "keyword": {
+    "calibration": {
+      "pairs": 4,
+      "requirements": 20,
+      "supported": 12,
+      "unsupported": 8,
+      "correctEvidence": 4,
+      "wrongEvidence": 0,
+      "missedSupported": 8,
+      "unsupportedMatches": 0,
+      "unsupportedAbstentions": 8
+    },
+    "evaluation": {
+      "pairs": 8,
+      "requirements": 40,
+      "supported": 24,
+      "unsupported": 16,
+      "correctEvidence": 11,
+      "wrongEvidence": 0,
+      "missedSupported": 13,
+      "unsupportedMatches": 3,
+      "unsupportedAbstentions": 13
+    }
+  }
+}

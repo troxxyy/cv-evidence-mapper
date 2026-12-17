@@ -1,0 +1,390 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "expectedRevision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+  "cutoff": 0.2869322896003723,
+  "summary": {
+    "duration": {
+      "supported": 4,
+      "unsupported": 4,
+      "results": {
+        "keyword": {
+          "missed support": 2,
+          "no match": 4,
+          "correct evidence": 2
+        },
+        "keyword with guard": {
+          "manual review": 8
+        },
+        "screened MiniLM": {
+          "correct evidence": 4,
+          "unsupported match": 4
+        },
+        "screened MiniLM with guard": {
+          "manual review": 8
+        }
+      }
+    },
+    "control": {
+      "supported": 8,
+      "unsupported": 8,
+      "results": {
+        "keyword": {
+          "correct evidence": 5,
+          "no match": 8,
+          "missed support": 3
+        },
+        "keyword with guard": {
+          "correct evidence": 5,
+          "no match": 8,
+          "missed support": 3
+        },
+        "screened MiniLM": {
+          "correct evidence": 7,
+          "no match": 7,
+          "missed support": 1,
+          "unsupported match": 1
+        },
+        "screened MiniLM with guard": {
+          "correct evidence": 7,
+          "no match": 7,
+          "missed support": 1,
+          "unsupported match": 1
+        }
+      }
+    },
+    "calendar wording": {
+      "supported": 1,
+      "unsupported": 1,
+      "results": {
+        "keyword": {
+          "no match": 1,
+          "missed support": 1
+        },
+        "keyword with guard": {
+          "manual review": 2
+        },
+        "screened MiniLM": {
+          "unsupported match": 1,
+          "correct evidence": 1
+        },
+        "screened MiniLM with guard": {
+          "manual review": 2
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "sample": "d01",
+      "category": "duration",
+      "requirement": "At least three years of Python experience",
+      "sourceLine": 1,
+      "outcomes": {
+        "keyword": "missed support",
+        "keyword with guard": "manual review",
+        "screened MiniLM": "correct evidence",
+        "screened MiniLM with guard": "manual review"
+      }
+    },
+    {
+      "sample": "d01",
+      "category": "control",
+      "requirement": "SQL",
+      "sourceLine": 2,
+      "outcomes": {
+        "keyword": "correct evidence",
+        "keyword with guard": "correct evidence",
+        "screened MiniLM": "correct evidence",
+        "screened MiniLM with guard": "correct evidence"
+      }
+    },
+    {
+      "sample": "d01",
+      "category": "control",
+      "requirement": "Kubernetes deployment",
+      "sourceLine": null,
+      "outcomes": {
+        "keyword": "no match",
+        "keyword with guard": "no match",
+        "screened MiniLM": "no match",
+        "screened MiniLM with guard": "no match"
+      }
+    },
+    {
+      "sample": "d02",
+      "category": "duration",
+      "requirement": "3+ years of Python experience",
+      "sourceLine": null,
+      "outcomes": {
+        "keyword": "no match",
+        "keyword with guard": "manual review",
+        "screened MiniLM": "unsupported match",
+        "screened MiniLM with guard": "manual review"
+      }
+    },
+    {
+      "sample": "d02",
+      "category": "control",
+      "requirement": "Data visualization",
+      "sourceLine": 2,
+      "outcomes": {
+        "keyword": "missed support",
+        "keyword with guard": "missed support",
+        "screened MiniLM": "correct evidence",
+        "screened MiniLM with guard": "correct evidence"
+      }
+    },
+    {
+      "sample": "d02",
+      "category": "control",
+      "requirement": "Java",
+      "sourceLine": null,
+      "outcomes": {
+        "keyword": "no match",
+        "keyword with guard": "no match",
+        "screened MiniLM": "no match",
+        "screened MiniLM with guard": "no match"
+      }
+    },
+    {
+      "sample": "d03",
+      "category": "duration",
+      "requirement": "A six-month placement using Jira",
+      "sourceLine": 1,
+      "outcomes": {
+        "keyword": "correct evidence",
+        "keyword with guard": "manual review",
+        "screened MiniLM": "correct evidence",
+        "screened MiniLM with guard": "manual review"
+      }
+    },
+    {
+      "sample": "d03",
+      "category": "control",
+      "requirement": "Git",
+      "sourceLine": 2,
+      "outcomes": {
+        "keyword": "correct evidence",
+        "keyword with guard": "correct evidence",
+        "screened MiniLM": "correct evidence",
+        "screened MiniLM with guard": "correct evidence"
+      }
+    },
+    {
+      "sample": "d03",
+      "category": "control",
+      "requirement": "R",
+      "sourceLine": null,
+      "outcomes": {
+        "keyword": "no match",
+        "keyword with guard": "no match",
+        "screened MiniLM": "no match",
+        "screened MiniLM with guard": "no match"
+      }
+    },
+    {
+      "sample": "d04",
+      "category": "duration",
+      "requirement": "1 year with Go",
+      "sourceLine": null,
+      "outcomes": {
+        "keyword": "no match",
+        "keyword with guard": "manual review",
+        "screened MiniLM": "unsupported match",
+        "screened MiniLM with guard": "manual review"
+      }
+    },
+    {
+      "sample": "d04",
+      "category": "control",
+      "requirement": "Technical documentation",
+      "sourceLine": 2,
+      "outcomes": {
+        "keyword": "missed support",
+        "keyword with guard": "missed support",
+        "screened MiniLM": "missed support",
+        "screened MiniLM with guard": "missed support"
+      }
+    },
+    {
+      "sample": "d04",
+      "category": "control",
+      "requirement": "Docker deployment",
+      "sourceLine": null,
+      "outcomes": {
+        "keyword": "no match",
+        "keyword with guard": "no match",
+        "screened MiniLM": "no match",
+        "screened MiniLM with guard": "no match"
+      }
+    },
+    {
+      "sample": "d05",
+      "category": "duration",
+      "requirement": "Four months of customer support experience",
+      "sourceLine": 2,
+      "outcomes": {
+        "keyword": "correct evidence",
+        "keyword with guard": "manual review",
+        "screened MiniLM": "correct evidence",
+        "screened MiniLM with guard": "manual review"
+      }
+    },
+    {
+      "sample": "d05",
+      "category": "control",
+      "requirement": "Java 21",
+      "sourceLine": 1,
+      "outcomes": {
+        "keyword": "correct evidence",
+        "keyword with guard": "correct evidence",
+        "screened MiniLM": "correct evidence",
+        "screened MiniLM with guard": "correct evidence"
+      }
+    },
+    {
+      "sample": "d05",
+      "category": "control",
+      "requirement": "ISO 27001",
+      "sourceLine": null,
+      "outcomes": {
+        "keyword": "no match",
+        "keyword with guard": "no match",
+        "screened MiniLM": "no match",
+        "screened MiniLM with guard": "no match"
+      }
+    },
+    {
+      "sample": "d06",
+      "category": "duration",
+      "requirement": "One year of R experience",
+      "sourceLine": null,
+      "outcomes": {
+        "keyword": "no match",
+        "keyword with guard": "manual review",
+        "screened MiniLM": "unsupported match",
+        "screened MiniLM with guard": "manual review"
+      }
+    },
+    {
+      "sample": "d06",
+      "category": "control",
+      "requirement": "Excel",
+      "sourceLine": 3,
+      "outcomes": {
+        "keyword": "correct evidence",
+        "keyword with guard": "correct evidence",
+        "screened MiniLM": "correct evidence",
+        "screened MiniLM with guard": "correct evidence"
+      }
+    },
+    {
+      "sample": "d06",
+      "category": "control",
+      "requirement": "Lab inventory management",
+      "sourceLine": null,
+      "outcomes": {
+        "keyword": "no match",
+        "keyword with guard": "no match",
+        "screened MiniLM": "unsupported match",
+        "screened MiniLM with guard": "unsupported match"
+      }
+    },
+    {
+      "sample": "d07",
+      "category": "duration",
+      "requirement": "12 months of C++ experience",
+      "sourceLine": 1,
+      "outcomes": {
+        "keyword": "missed support",
+        "keyword with guard": "manual review",
+        "screened MiniLM": "correct evidence",
+        "screened MiniLM with guard": "manual review"
+      }
+    },
+    {
+      "sample": "d07",
+      "category": "control",
+      "requirement": "Relational schema design",
+      "sourceLine": 2,
+      "outcomes": {
+        "keyword": "missed support",
+        "keyword with guard": "missed support",
+        "screened MiniLM": "correct evidence",
+        "screened MiniLM with guard": "correct evidence"
+      }
+    },
+    {
+      "sample": "d07",
+      "category": "control",
+      "requirement": "Remote work",
+      "sourceLine": null,
+      "outcomes": {
+        "keyword": "no match",
+        "keyword with guard": "no match",
+        "screened MiniLM": "no match",
+        "screened MiniLM with guard": "no match"
+      }
+    },
+    {
+      "sample": "d08",
+      "category": "duration",
+      "requirement": "Two years of hands-on Docker experience",
+      "sourceLine": null,
+      "outcomes": {
+        "keyword": "no match",
+        "keyword with guard": "manual review",
+        "screened MiniLM": "unsupported match",
+        "screened MiniLM with guard": "manual review"
+      }
+    },
+    {
+      "sample": "d08",
+      "category": "control",
+      "requirement": "Azure",
+      "sourceLine": 2,
+      "outcomes": {
+        "keyword": "correct evidence",
+        "keyword with guard": "correct evidence",
+        "screened MiniLM": "correct evidence",
+        "screened MiniLM with guard": "correct evidence"
+      }
+    },
+    {
+      "sample": "d08",
+      "category": "control",
+      "requirement": "Project budgeting",
+      "sourceLine": null,
+      "outcomes": {
+        "keyword": "no match",
+        "keyword with guard": "no match",
+        "screened MiniLM": "no match",
+        "screened MiniLM with guard": "no match"
+      }
+    },
+    {
+      "sample": "g01",
+      "category": "calendar wording",
+      "requirement": "Using Python professionally since 2022",
+      "sourceLine": null,
+      "outcomes": {
+        "keyword": "no match",
+        "keyword with guard": "manual review",
+        "screened MiniLM": "unsupported match",
+        "screened MiniLM with guard": "manual review"
+      }
+    },
+    {
+      "sample": "g02",
+      "category": "calendar wording",
+      "requirement": "React development from 2021 through 2024",
+      "sourceLine": 1,
+      "outcomes": {
+        "keyword": "missed support",
+        "keyword with guard": "manual review",
+        "screened MiniLM": "correct evidence",
+        "screened MiniLM with guard": "manual review"
+      }
+    }
+  ]
+}
